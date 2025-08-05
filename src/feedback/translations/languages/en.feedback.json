@@ -1,0 +1,50 @@
+{
+    "common": {
+        "loading": "Loading",
+        "donate": "Donate",
+        "becomeSponsor": "Become a sponsor"
+    },
+    "comment": {
+        "placeholder": "Your answer",
+        "delete": "Delete",
+        "update": "Update",
+        "save": "Save",
+        "hidden": "Your vote has been hidden by the event organizer. Contact them for more information"
+    },
+    "vote": {
+        "adminNotAnonymous": "You are logged in to the admin, your vote will not be anonymous.",
+        "rangePassed": "Unable to save the vote, the vote period has passed.",
+        "rangeNotReached": "You cannot vote before the ",
+        "yourVote": "from you"
+    },
+    "searchPlaceholder": "Search",
+    "searchNoMatchAtAll": "No talk matched your criteria.",
+    "searchNoMatch": "No talk matched your criteria on ",
+    "searchExtendedMatch": "Talk(s) on the other day matching your search:",
+    "speakerAvatar": "Avatar of",
+    "speaker": "speaker",
+    "speakers": "speakers",
+    "talks": {
+        "menuNoDate": "Without date",
+        "list": "Go to talks list",
+        "vote": "Vote for the talk ",
+        "date": "Display talks for the "
+    },
+    "footer": {
+        "madeBy": "Powered by"
+    },
+    "project": {
+        "errorLoad": "Unable to load the event",
+        "errorLoadVotes": "Unable to load event votes"
+    },
+    "auth": {
+        "errorLogin": "Unable to identify you as guest"
+    },
+    "qrCode": {
+        "switchToLightMode": "Switch to Light Mode",
+        "switchToDarkMode": "Switch to Dark Mode",
+        "downloadPng": "Download PNG",
+        "downloadSvg": "Download SVG",
+        "close": "Close"
+    }
+}

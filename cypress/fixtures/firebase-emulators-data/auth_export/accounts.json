@@ -1,0 +1,26 @@
+{
+    "kind": "identitytoolkit#DownloadAccountResponse",
+    "users": [
+        {
+            "localId": "g9pdqJF6lXfuJDX6lF4CkQeESbp7",
+            "createdAt": "1610279775926",
+            "lastLoginAt": "1721570310170",
+            "passwordHash": "fakeHash:salt=fakeSaltzzo6zOaZRxtvZVXIZmlp:password=azerty",
+            "salt": "fakeSaltzzo6zOaZRxtvZVXIZmlp",
+            "passwordUpdatedAt": 1721570261658,
+            "providerUserInfo": [
+                {
+                    "providerId": "password",
+                    "email": "hugo@example.com",
+                    "federatedId": "hugo@example.com",
+                    "rawId": "hugo@example.com"
+                }
+            ],
+            "validSince": "1721570261",
+            "email": "hugo@example.com",
+            "emailVerified": true,
+            "disabled": false,
+            "lastRefreshAt": "2024-07-21T13:58:30.171Z"
+        }
+    ]
+}

@@ -1,0 +1,339 @@
+{
+    "auth": {
+        "emailNotVerified": "Vous devez vérifier votre adresse email en utilisant le lien que vous avez reçu dans votre boîte email.",
+        "retry": "Réessayez",
+        "errorLogin": "Erreur lors de l'authentification anonyme.",
+        "errorAnonymous": "Vous ne pouvez pas utiliser l'admin en mode anonyme"
+    },
+    "baseComponents": {
+        "search": "Recherche",
+        "imageUrl": "URL de l'image",
+        "uploadImage": "Charger l'image",
+        "imageHelp": "L'image doit être au format png, jpeg ou svg et faire moins de 20 Mo"
+    },
+    "common": {
+        "back": "Retour",
+        "cancel": "Annuler",
+        "copy": "Copier",
+        "save": "Sauvegarder",
+        "download": "Télécharger",
+        "close": "Fermer",
+        "saved": "Sauvegardé",
+        "preview": "Aperçu",
+        "pick": "Sélectionner",
+        "attention": "Attention",
+        "or": "OU",
+        "clear": "Enlever",
+        "edit": "Modifier",
+        "dropzone": {
+            "image": {
+                "button": "Charger une image",
+                "indication": "Déposer une image ici",
+                "confirm": "Relacher l'image pour la charger",
+                "failUpload": "Erreur lors du chargement de l'image: "
+            }
+        },
+        "showAll": "Voir tout",
+        "showLess": "Voir moins",
+        "loading": "Chargement",
+        "donate": "Faire un don",
+        "donationHint": "Cette fonctionnalité est onéreuse, nous avons besoin de votre soutien pour qu'elle reste gratuite. Si vous aimez cette application, pensez à faire un don.",
+        "donationContinue": "Ouvrir la page des dons",
+        "becomeSponsor": "Devenir sponsor"
+    },
+    "project": {
+        "errorProjectsLoad": "Erreur lors du chargement des projets.",
+        "errorLoad": "Erreur lors du chargement du projet.",
+        "errorLoadVotes": "Erreur lors du chargement des votes.",
+        "saveSuccess": "Évènement sauvegardé",
+        "saveFail": "Erreur lors de la sauvegarde de l'évènement",
+        "newSuccess": "Nouvel évènement créé! Redirection en cours...",
+        "newFail": "Erreur lors de la création de l'évènement, "
+    },
+    "dashboard": {
+        "comments": "Commentaires",
+        "commentsPerUser": "Commentaires par utilisateur",
+        "highlights": "Chiffres clé",
+        "mostVoted": "Les plus votés",
+        "leastVotedTalks": "Les moins votés",
+        "mostCommented": "Les plus commentés",
+        "noVotes": "Pas encore de vote",
+        "totalVoters": "Votant",
+        "votes": "Votes",
+        "votesPerHour": "Vote par heure",
+        "votesPerUser": "Vote par utilisateur"
+    },
+    "defaultVotingForm": {
+        "fun": "Drôle/original 😃",
+        "learned": "J'ai beaucoup appris 🤓",
+        "interesting": "Super intéressant 👍",
+        "speaker": "Très bon orateur/oratrice 👏",
+        "nclear": "Pas clair 🧐",
+        "technical": "Trop technique 🤖",
+        "example": "Pas assez de démo/exemple 🤔",
+        "complex": "Trop complexe 🤯",
+        "comment": "Commentaire"
+    },
+    "layout": {
+        "404": "L'URL demandée {{pathname}} est introuvable sur ce serveur.",
+        "goToAdmin": "Ouvrir l'admin",
+        "seeEvent": "Voir l'évènement",
+        "sidebar": {
+            "data": "DONNÉES",
+            "settings": "RÉGLAGES"
+        },
+        "faq": "FAQ",
+        "support": "Support",
+        "closeSupport": "Fermer le support"
+    },
+    "newEvent": {
+        "step1": {
+            "fieldName": "Nom de l'évènement",
+            "name": "Quel est le nom de votre évènement ?",
+            "nameRequired": "Le nom de l'évènement est requis",
+            "submit": "Continuer",
+            "title": "Créer un nouvel évènement (étape 1/3)",
+            "eventIdName": "ID de l'évènement",
+            "eventIdDescription": "Votre identifiant d'évènement global unique, utilisé dans votre URL de feedback et d'autres éléments. Une fois l'évènement créé, l'identifiant ne peut pas être modifié.",
+            "eventIdRequired": "L'ID de l'évènement est requis",
+            "eventIdExist": "Cet identifiant n'est pas disponible",
+            "eventIdNotValid": "L'ID de l'évènement ne peut contenir que des chiffres, des lettres minuscules et des traits d'union",
+            "eventIdTooShort": "L'ID de l'évènement doit contenir au moins 3 caractères"
+        },
+        "step2": {
+            "back": "Retour",
+            "continue": "Continuer",
+            "create": "Créer un évènement",
+            "projectTypeHoverboard": "Hoverboard v2 Firestore",
+            "projectTypeHoverboardDetail": "Les présentations / orateurs / calendrier seront récupérés directement au chargement de la page à partir de votre propre base de données Firestore en suivant le modèle de Hoverboard v2.",
+            "projectTypeJsonurl": "JSON API URL",
+            "projectTypeJsonurlDetail": "Vous fournissez une URL vers un .json que vous hébergerez (sur gist.github.com ou un autre serveur statique) ou une API pour votre propre base de donnée. Le modèle du .json devra correspondre à celui d'OpenFeedback, vous pourrez le vérifier sur l'écran suivant. ",
+            "projectTypeOpenfeedback": "Base de donnée OpenFeedback (par défaut)",
+            "projectTypeOpenfeedbackDetail": "Vous pouvez saisir manuellement les présentations / orateurs / calendrier sur OpenFeedback. Ils ne seront pas synchronisés avec un autre service. Aucune configuration supplémentaire n'est requise.",
+            "projectTypeRequired": "Vous devez choisir la façon dont vous souhaitez configurer l'évènement",
+            "stepTitle": "Créer un nouvel évènement (étape 2/3)",
+            "stepTitleDone": "Créer un nouvel évènement (étape 2/2)",
+            "title": "Comment voulez-vous charger vos données ?",
+            "useOrganizationData": "Utiliser les paramètres de l'organisation"
+        },
+        "step3": {
+            "back": "Retour",
+            "firebaseCredentials": "Entrez vos informations d'identification Firebase",
+            "jsonurl": "Quelle est l'URL de votre API ou du JSON ?",
+            "notManaged": "Ce type de projet n'est pas géré, cela ne devrait pas se produire, soit vous n'êtes pas un bon développeur, soit ¯ \\ _ (ツ) _ / ¯",
+            "stepTitle": "Créer un nouvel événement (étape 3/3)",
+            "submit": "Créer l'événement",
+            "validation": "Validation"
+        },
+        "dialogCreating": "Création de l'évènement..."
+    },
+    "root": {
+        "create": "Créer un nouvel événement",
+        "userNotVerified": "Utilisateur non vérifié",
+        "loading": "Chargement de vos évènements et organisations...",
+        "organization": {
+            "noOrganizationName": "Vos évènements OpenFeedback"
+        },
+        "selectEvent": "Sélectionner l'évènement "
+    },
+    "organization": {
+        "title": "Organisation",
+        "goBackToProjects": "Revenir à la liste des évènements",
+        "errorsLoadOrganizations": "Erreur lors du chargement de vos organisations.",
+        "new": "Nouvelle organisation",
+        "newSuccess": "Nouvelle organisation créé! Redirection en cours...",
+        "newFail": "Erreur lors de la création de l'organisation",
+        "edit": "Modifier l'organisation",
+        "create": "Créer l'organisation",
+        "name": "Nom de l'organisation",
+        "nameRequired": "Le nom de votre petite organisation est obligatoire.",
+        "tabTheme": "Thème",
+        "saveSuccess": "Organisation sauvergardée",
+        "saveFail": "Erreur lors de la sauvegarde de l'organisation",
+        "confirmOwner": "Vous allez remplacer le propriétaire de l'organisation. Cet utilisateur pourra donc faire toutes les actions possibles (même la supprimer), voulez vous continuer ?",
+        "confirmOwnerButton": "Changer le propriétaire",
+        "rightDenied": "Vous n'avez pas le droit de modifier l'organisation. Demandez au propriétaire ou à un admin de l'organisation.",
+        "rolesTitle": "Description des rôles d'une organisation",
+        "rolesDescription": "La liste qui suit décrit les différentes rôles de lecture/édition/suppressions d'une organisation. Vous pouvez également mettre un rôle spécifique dans l'évènement lui même. En ajoutant un lecteur à l'organisation, vous pourrez l'ajouter plus facilement à l'évènement.",
+        "roles": {
+            "viewer": "Accès en lecture à l'oganisation et ses évènements.",
+            "editor": "Comme lecteur + modifier tous les évènements et en créer. L'éditeur peut également supprimer les évènements de l'organisation dont il est propriétaire.",
+            "admin": "Comme éditeur + gérer l'organisation: membres, rôles, bulletin de vote et thème.",
+            "owner": "Comme l'admin +  gérer le role de propriétaire (un seul propriétaire) et supprimer l'organisation."
+        },
+        "infoData": "Les paramètres de l'organisation, du bulletin de vote et du thème sont appliqués lors de la création d'évènement, ils n'affectent pas les évènements existants.",
+        "settings": "Paramètres"
+    },
+    "rooting": {
+        "dashboard": "Statistiques",
+        "talks": "Présentations",
+        "speakers": "Orateurs",
+        "moderation": "Modération",
+        "settingEvent": "Évènement & thème",
+        "settingVotingform": "Bulletin de vote",
+        "settingSetup": "Paramètres",
+        "settingUsers": "Utilisateurs"
+    },
+    "settingsEvent": {
+        "cancel": "Annuler",
+        "chooseColor": "Choisissez la couleur",
+        "delete": "Supprimer",
+        "error": "Vous avez une erreur, cela vous dérangerait-il de la corriger avant de l'enregistrer ? Merci beaucoup.",
+        "newChipColors": "Ajouter une pastille de couleur",
+        "fieldChipColors": "Couleurs des pastilles",
+        "fieldFaviconUrl": "Favicon*",
+        "fieldFaviconUrlNotValid": "Le favicon n'est pas une URL valide",
+        "fieldFaviconUrlRequired": "Le favicon est obligatoire",
+        "fieldLogoUrl": "Logo*",
+        "fieldLogoUrlNotValid": "Le logo n'est pas une URL valide",
+        "fieldLogoUrlRequired": "Le logo est obligatoire",
+        "fieldName": "Nom*",
+        "fieldNameRequired": "Le nom du projet est obligatoire",
+        "fieldSchedule": "Lien du calendrier",
+        "fieldScheduleNotValid": "Le lien du calendrier n'est pas une URL valide",
+        "fieldVoteClose": "Heure de fin des votes (dans votre fuseau horaire)",
+        "fieldVoteOpen": "Heure du début des votes (dans votre fuseau horaire)",
+        "fieldVoteRange": "Restreindre la date de début/fin des votes",
+        "pick": "Choisir",
+        "save": "Sauvegarder",
+        "hideEventName": "Ne pas afficher le nom de l'évènement dans les feedbacks (uniquement le logo)"
+    },
+    "settingsSetup": {
+        "cannotChange": "Vous ne pouvez pas changer le mode de configuration après avoir créé l'évènement.",
+        "config": "Configuration",
+        "hoverboard": {
+            "apiKeyRequired": "La clé API est requise",
+            "dbUrlRequired": "L'URL de la base de données est obligatoire",
+            "dbUrlValid": "L'URL de la base de données doit être une URL valide",
+            "projectIdRequired": "L'ID de projet Firebase est obligatoire"
+        },
+        "json": {
+            "fieldJsonUrl": "JSON API URL",
+            "jsonUrlRequired": "L'URL de l'API est obligatoire",
+            "jsonUrlValid": "L'URL de l'API doit être une URL valide",
+            "showJsonModel": "Afficher le modèle JSON"
+        },
+        "setupMode": "Mode de configuration",
+        "validateConfig": "VALIDER LA CONFIG",
+        "validation": "Validation",
+        "deleteEvent": {
+            "button": "Supprimer l'évènement",
+            "confirmTitle": "Êtes-vous sûr de vouloir supprimer l'évènement ?",
+            "confirmDescription": "Supprimer l'évènement est définitif, il n'y aura plus de donnée et les votes seront supprimés.",
+            "deleted": "Évènement supprimé !",
+            "errors": {
+                "permissionDenied": "Seul le propriétaire de l'évènement peut le supprimer.",
+                "defaultError": "Erreur lors de la suppression de l'évènement, "
+            }
+        },
+        "resetVotes": {
+            "button": "Réinitialiser les votes à zéro",
+            "confirmTitle": "Êtes-vous sûr de vouloir réinitialiser/supprimer tous les votes ?",
+            "confirmDescription": "Ceci est définitif, tous les votes seront supprimés.",
+            "deleted": "Votes supprimés."
+        },
+        "settings": "Paramètres",
+        "languages": "Langues additionnelles (pour le bulletin de votes)",
+        "disableSoloTalkRedirect": "Forcer la redirection à la présentation si il n'y en a qu'une listé",
+        "hideVotesUntilUserVote": "Cacher les votes des autres utilisateurs tant que l'utilisateur n'a pas voté pour la présentation ou que la période de vote est ouverte (ajoutez ?displayVotes=true à l'URL pour afficher les votes directement)",
+        "liveUserVotes": "Affichage des votes en temps réel (les votes des utilisateurs seront affichés en direct, sans recharger la page)",
+        "displayFullDates": "Afficher les dates complètes (jour de la semaine + numéro du jour + mois) au lieu de seulement le jour de la semaine et le numéro du jour dans la liste des présentations."
+    },
+    "users": {
+        "add": "Ajouter un utilisateur",
+        "emailNotValid": "L'email de l'utilisateur doit être un email valide, non mais !",
+        "emailRequired": "L'adresse email de l'utilisateur est obligatoire. Pensez-vous que vous pourriez inviter Personne ? Et bien non !",
+        "invitation": "Invitation",
+        "invite": {
+            "default": "a disparu",
+            "emailSent": "envoyé",
+            "error": "échoué",
+            "new": "créé"
+        },
+        "invites": "INVITATION(S) EN ATTENTE",
+        "Member": "Membre",
+        "memberEmail": "Email de l'utilisateur",
+        "on": "le",
+        "userType": "Role de l'utilisateur",
+        "typeRequired": "Type d'utilisateur requis",
+        "typeNotValid": "Le type d'utilisateur n'est pas valide...",
+        "Owner": "Propriétaire",
+        "Admin": "Administrateur",
+        "Editor": "Éditeur",
+        "Viewer": "Lecteur",
+        "submit": "Ajouter un membre",
+        "errorUserNotExist": "L'utilisateur n'existe pas",
+        "errorUserLoadFail": "Erreur lors du chargement des détails de l'utilisateur, ",
+        "errorUserAlreadyInvited": "L'utilisateur a déjà été invité.",
+        "successInvite": "L'utilisateur a été invité et recevra un email bientôt.",
+        "errorInvite": "Erreur lors de l'invitation de l'utilisateur ",
+        "invitationGetFail": "Erreur lors du chargement de votre invitation, demandez en une nouvelle svp.",
+        "errorPendingInvitesFailed": "Erreur lors du chargement des invitations en attente, ",
+        "cancelInviteFail": "Erreur lors de l'annulation de l'invitation, ",
+        "inviteAlreadyUsed": "L'invitation a déjà été utilisé",
+        "inviteCompleted": "Invite terminé, vous allez être rediriger vers l'évènement ou l'organisation"
+    },
+    "settingsVotingForm": {
+        "new": "Nouveau choix de vote",
+        "title": "Choix de vote",
+        "resetToDefault": "Réinitialiser",
+        "resetToDefaultDialogTitle": "Êtes-vous sûr de vouloir réinitialiser le formulaire ?",
+        "resetToDefaultDialogDesc": "Les votes existant ne seront plus affiché, les statistiques listeront toujours ces votes.",
+        "typeText": "Texte",
+        "typeBoolean": "Pastille",
+        "typeTitle": "Titre",
+        "typeSeparator": "Séparateur",
+        "editLang": "Vous pouvez modifier les langues depuis la page Évènement & thème.",
+        "typeChangeDialogTitle": "Changement de type de vote",
+        "typeChangeDialogDesc": "Le type d'un choix de vote a changé ou un choix de vote a été supprimé. Si il y a déjà des votes liés à ce choix, ils ne seront plus visible.",
+        "typeChangeDialogConfirm": "Sauvegarder",
+        "saveSuccess": "Bulletin de vote sauvegardé",
+        "saveFail": "Sauvegarde échoué, ",
+        "tipLanguagesContent": "Traduisez le bulletin de vote dans plusieurs langues en les ajoutant dans les "
+    },
+    "speakers": {
+        "addButton": "Ajouter un orateur·rice",
+        "addTitle": "Ajouter un·e nouveau·elle orateur·rice à l'événement",
+        "cannotChange": "Les orat·eurs·rices ne peuvent pas être modifié·e·s depuis OpenFeedback pour ce projet. Reportez-vous à la configuration de vos services externes pour le faire.",
+        "name": "Prénom/nom*",
+        "nameRequired": "Le prénom du orateur·rice est obligatoire.",
+        "photoUrl": "Photo",
+        "photoValid": "L'URL de la photo n'est pas une URL valide.",
+        "social": "Page de profil sur un réseau social",
+        "socialValid": "L'URL du réseau social n'est pas une URL valide.",
+        "submit": "Ajouter un·e orateur·rice",
+        "submitContinue": "Ajouter un·e orateur·rice et en ajouter un·e autre",
+        "removeConfirmTitle": "Orateur·rice lié à des présentations",
+        "removeConfirmDesc": "Cet·te  orateur·rice est lié·e à au moins une présentation, êtes vous sûr de vouloir l'ôter ?",
+        "removeConfirmButton": "Ôter l'orateur·rice"
+    },
+    "talks": {
+        "addTalks": "Ajouter des présentations",
+        "cannotChange": "Les présentations ne peuvent pas être modifiées depuis OpenFeedback pour ce projet. Reportez-vous à la configuration de vos services externes pour le faire.",
+        "fieldEndTime": "Heure de fin",
+        "fieldSpeakers": "Orateur·rice·s",
+        "fieldStartTime": "Heure de début",
+        "fieldTags": "Mots clés",
+        "fieldTitle": "Titre*",
+        "fieldTitleRequired": "Le titre de la présentation est obligatoire.",
+        "fieldTrack": "Titre de la salle",
+        "speakerMissing": "Cet·te orateur·rice est absent·e des données, il·elle a probablement été supprimé·e",
+        "submit": "Ajouter une présentation",
+        "submitContinue": "Ajouter une présentation et en ajouter une autre",
+        "titleAdd": "Ajouter une nouvelle présentation à l'événement",
+        "titleEdit": "Modifier une présentation",
+        "addNewSpeaker": "Ajouter un·e orateur·rice à la présentation"
+    },
+    "moderation": {
+        "open": "Ouvrir la présentation",
+        "hide": "Cacher",
+        "hidden": "Votes cachés",
+        "hideDialogTitle": "Cacher le vote",
+        "hideDialogDescription": "En cachant un vote, vous empêchez tout le monde en dehors des administrateurs de l'évènement voir le vote. Le votant pourra toujours le mettre à jour mais le vote restera caché jusqu'à ce que vous décidiez de l'afficher.",
+        "unhideDialogTitle": "Décacher le vote",
+        "unhideDialogDescription": "Décacher le vote pour qu'il soit visible de tout le monde.",
+        "unhideDialogConfirm": "Décacher le vote",
+        "hideVoteFail": "Échec du cachage du vote, ",
+        "unhideVoteFail": "Échec du décachage du vote, "
+    }
+}
